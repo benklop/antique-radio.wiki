@@ -1,7 +1,7 @@
 # Hardware Integration
 
 * integrate LED changes into logo display code or vice versa
-  * evaluate (PyDisplay)[https://downloads.sourceforge.net/project/pydisplay/pydisplay-0.2/pydisplay-0.2.0/pydisplay-0.2.0.tar.gz?r=https%3A%2F%2Fsourceforge.net%2Fprojects%2Fpydisplay%2Ffiles%2Fpydisplay-0.2%2Fpydisplay-0.2.0%2Fpydisplay-0.2.0.tar.gz%2Fdownload&ts=1534530614] for using python for display connection
+  * evaluate [PyDisplay](https://downloads.sourceforge.net/project/pydisplay/pydisplay-0.2/pydisplay-0.2.0/pydisplay-0.2.0.tar.gz?r=https%3A%2F%2Fsourceforge.net%2Fprojects%2Fpydisplay%2Ffiles%2Fpydisplay-0.2%2Fpydisplay-0.2.0%2Fpydisplay-0.2.0.tar.gz%2Fdownload&ts=1534530614) for using python for display connection
 * create init script for displaying logo and disabling LEDs on boot
 * disable the mycroft mark 1 platform service so it does not screw with things
 * update arduino code for knobs to send media keys, to allow for easier testing using a regular keyboard.
