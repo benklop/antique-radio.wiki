@@ -7,6 +7,12 @@
 * update arduino code for knobs to send media keys, to allow for easier testing using a regular keyboard.
 * use the 'headless' mopidy plugin as a template for getting the knobs working to control mopidy
 
+* Get a driver going for the ADC
+* get a driver going for the FM radio
+* get a driver going for the FM metadata
+* write a mopidy plugin to scan the frequencies for stations, fill in metadata for channel names, and integrate FM radio in a similar way to internet radio.
+
+* now that it's possible to use the radio without internet, add a battery
 # Software integration
 * decide on an architecture for the VFD. I *think* I will need to use a C++ app to get images to the screen fast enough to support low framerate video, then have it accept input (on a socket?) from multiple applications for displaying images and text. This could possibly use the LCDProc protocol.
 * get PulseAudio spectrum analyser working with the VFD
